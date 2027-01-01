@@ -15,6 +15,7 @@ extern const Theme dial_theme;
 extern const Theme hud_theme;
 extern const Theme departures_theme;
 extern const Theme gallery_theme;
+extern const Theme segue_theme;
 
 static const Theme *const themes[] = {
     &accordion_theme,
@@ -29,7 +30,8 @@ static const Theme *const themes[] = {
     &dial_theme,
     &hud_theme,
     &departures_theme,
-    &gallery_theme
+    &gallery_theme,
+    &segue_theme
 };
 
 const Theme *theme_registry_find(const char *name)

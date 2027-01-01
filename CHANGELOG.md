@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Segue theme (`segue`): one large logo, a thin line and a list of names on
+  black, with logos that shrink and grow into each other. Its layout follows
+  the Segue theme for GRUB.
+
 ## [0.1.7] - 2026-11-12
 
 Safer font handling, kernel copies that survive a full EFI partition and a
