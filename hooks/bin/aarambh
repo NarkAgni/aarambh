@@ -19,7 +19,7 @@ set -uo pipefail
 
 LIB_DIR="${AARAMBH_LIB_DIR:-/usr/local/lib/aarambh}"
 TIMEOUT_MAX=999
-THEMES="accordion minimal glass-sidebar editorial editorial-dark cinema honeycomb constellation picker-wheel dial hud departures gallery"
+THEMES="accordion minimal glass-sidebar editorial editorial-dark cinema honeycomb constellation picker-wheel dial hud departures gallery segue"
 ACTIONS=()
 
 usage() {
