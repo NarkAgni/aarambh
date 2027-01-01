@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `docs/demo/index.html`, a web page that plays a short recording of every
+  theme, so they can be compared before installing.
+
 ## [0.1.7] - 2026-11-12
 
 Safer font handling, kernel copies that survive a full EFI partition and a

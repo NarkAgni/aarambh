@@ -20,6 +20,9 @@ the firmware logo and the login screen.
 13 built-in themes. Switch with `aarambh --theme <name>`; each has a matching
 boot, restart and shutdown splash.
 
+To see them move before you install, clone the repository and open
+`docs/demo/index.html` in a browser: it plays a short recording of every theme.
+
 <table>
 <tr>
 <td align="center" width="33%">
@@ -1369,6 +1372,7 @@ aarambh/
 │   └── qemu/                   Boot the menu in a virtual machine
 ├── docs/THEMES.md              Writing a theme
 ├── docs/SECURE_BOOT.md         Installing with Secure Boot on, screen by screen
+├── docs/demo/                  Web page with a recording of every theme
 └── docs/screenshots/           One screenshot per theme, secure-boot/ for the guide
 ```
 
